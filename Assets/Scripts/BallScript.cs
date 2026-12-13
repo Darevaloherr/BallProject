@@ -65,4 +65,9 @@ public class BallScript : MonoBehaviour
     {
        
     }
+
+    public void OnCollisionEnter2(Collision collision)
+    {
+        Destroy(gameObject);
+    }
 }

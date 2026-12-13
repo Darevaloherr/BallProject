@@ -23,15 +23,6 @@
                     "processors": "",
                     "interactions": "",
                     "initialStateCheck": false
-                },
-                {
-                    "name": "Sonreir",
-                    "type": "Button",
-                    "id": "ab140527-1539-46b2-8b73-fc0dc8287247",
-                    "expectedControlType": "",
-                    "processors": "",
-                    "interactions": "",
-                    "initialStateCheck": false
                 }
             ],
             "bindings": [
@@ -49,7 +40,7 @@
                 {
                     "name": "up",
                     "id": "06bf5c17-aaba-4ef9-844f-2b88ebb17963",
-                    "path": "<Keyboard>/i",
+                    "path": "<Keyboard>/w",
                     "interactions": "",
                     "processors": "",
                     "groups": "",
@@ -60,7 +51,7 @@
                 {
                     "name": "down",
                     "id": "02c6940a-e14f-4d50-99b1-f8ffce321ed3",
-                    "path": "<Keyboard>/k",
+                    "path": "<Keyboard>/s",
                     "interactions": "",
                     "processors": "",
                     "groups": "",
@@ -71,7 +62,7 @@
                 {
                     "name": "left",
                     "id": "96b175cd-927d-4eec-ae38-80e948fc9456",
-                    "path": "<Keyboard>/j",
+                    "path": "<Keyboard>/a",
                     "interactions": "",
                     "processors": "",
                     "groups": "",
@@ -82,7 +73,7 @@
                 {
                     "name": "right",
                     "id": "973d827c-228b-446f-ae9a-1b6582dcde86",
-                    "path": "<Keyboard>/l",
+                    "path": "<Keyboard>/d",
                     "interactions": "",
                     "processors": "",
                     "groups": "",
@@ -93,22 +84,11 @@
                 {
                     "name": "",
                     "id": "eb46e399-c6a0-4ca9-a80d-627522d173f1",
-                    "path": "<Keyboard>/h",
+                    "path": "<Keyboard>/space",
                     "interactions": "",
                     "processors": "",
                     "groups": "",
                     "action": "Jump",
-                    "isComposite": false,
-                    "isPartOfComposite": false
-                },
-                {
-                    "name": "",
-                    "id": "ed2ad933-756f-4add-a533-10443ec64f39",
-                    "path": "",
-                    "interactions": "",
-                    "processors": "",
-                    "groups": "",
-                    "action": "Sonreir",
                     "isComposite": false,
                     "isPartOfComposite": false
                 }
